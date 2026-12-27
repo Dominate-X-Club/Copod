@@ -5,6 +5,7 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import DatePickerDemo from "../ui/date-picker";
+import Link from "next/link";
 
 export default function BookingForm() {
     return (
@@ -28,8 +29,11 @@ export default function BookingForm() {
                     <DatePickerDemo></DatePickerDemo>
                 </form>
             </CardContent>
-            <CardFooter className="flex justify-between">
-                <Button className="bg-black text-main border-white shadow-base-black">Book Your Slot</Button>
+            <CardFooter className="flex flex-wrap gap-4">
+                <Button asChild className="bg-black text-main border-white shadow-base-black">
+                    <Link href="/booking">Find available slots</Link>
+                </Button>
+                <span className="text-sm">No contact details needed to browse.</span>
             </CardFooter>
         </Card>
     )

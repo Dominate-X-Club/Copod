@@ -42,3 +42,60 @@ DEPLOYMENT_URL
 > Create a supabase project with `postgres db` if not already, then find its `URL` and `ANON Key` on [supabase.com](supabase.com)
 
 > Deployment URL is used fill the meta data json
+
+### Recording planner
+
+Open `/booking` without signing in. The existing Supabase middleware still
+requires the project environment variables above. Select a studio, date and
+start time in Indian Standard Time, then adjust guests, category and an
+optional public offer. Email/password login returns to the chosen session.
+The planner rechecks the selection against the current schedule and calculates
+a fresh estimate. It never places a hold, takes payment or creates a booking.
+
+With no `BOOKING_CATALOG_URL`, the page shows a clearly labelled 30-day
+preview with sample rates and codes `DEMO10` and `REFER15`.
+To use a studio schedule, set this server-side variable to a trusted JSON
+endpoint. Each page request loads the feed without caching. A failed or
+invalid response displays an error instead of preview slots.
+
+Example response (replace the date with an upcoming date)
+
+```json
+{
+  "studios": [
+    {
+      "id": "example",
+      "name": "Example studio",
+      "slots": [{ "date": "2027-01-15", "time": "10:00", "price": 10000 }]
+    }
+  ],
+  "extraGuest": 500,
+  "upgrades": { "Silver": 0, "Gold": 1500, "Diamond": 3000 },
+  "offers": [{ "code": "DEMO10", "percent": 10 }]
+}
+```
+
+Include only available slots. Use unique studio IDs and unique start times
+per studio and date. Amounts are whole rupees. A slot includes one guest.
+The discount applies after extra guests and the category upgrade. The feed
+is visible to visitors and the selection travels through the login URL.
+Use only publicly advertised offers. A future checkout must independently
+validate availability, eligibility and price on the server.
+
+Run `node --experimental-strip-types --test tests/booking.test.mjs` with
+Node.js 22.6 or later to check scheduling, quoting and login handoff.
+
+### Facilities and pricing
+
+The public `/facilities` page links from `/booking`. The equipment overview
+describes the [West End Marg studio in the original brief](https://github.com/Dominate-X-Club/Copod/issues/1).
+It makes no assumptions about equipment at other studios or category benefits.
+
+The price comparison uses the planner’s `BOOKING_CATALOG_URL` and preview
+mode. Each studio uses its lowest-priced future slot, with the earliest start
+breaking ties. The table compares all nine guest and category combinations
+before discounts. Following a price sends the selection to the planner for a
+fresh estimate. No rates are stored in the URL.
+
+Run `node --experimental-strip-types --test tests/*.test.mjs` to include the
+comparison and booking handoff tests.

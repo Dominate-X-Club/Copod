@@ -4,8 +4,9 @@ import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 
 import { createClient } from '@/utils/supabase/server';
+import { bookingPath } from '@/lib/booking';
 
-export async function login(email:string,password:string) {
+export async function login(email: string, password: string, booking?: string) {
   const supabase = createClient();
 
   // type-casting here for convenience
@@ -29,7 +30,7 @@ export async function login(email:string,password:string) {
   }
 
   revalidatePath('/', 'layout');
-  redirect('/');
+  redirect(bookingPath(booking));
 }
 
 export async function signup(email:string,password:string) {
