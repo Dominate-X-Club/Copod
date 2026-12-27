@@ -1,0 +1,342 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3112" viewBox="0 0 1440 3112" role="img" aria-labelledby="title description">
+<title id="title">Copod managed podcast studio in New Delhi</title><desc id="description">Desktop design with a vintage microphone, first episode guide, studio services, episode estimate and contact information.</desc>
+<defs>
+<linearGradient id="silver" x2="1" y2="0">
+<stop offset="0.000" stop-color="#7954a8"/>
+<stop offset="0.125" stop-color="#dabdff"/>
+<stop offset="0.250" stop-color="#fffefb"/>
+<stop offset="0.375" stop-color="#dcd5ed"/>
+<stop offset="0.500" stop-color="#a4a2c6"/>
+<stop offset="0.625" stop-color="#66628d"/>
+<stop offset="0.750" stop-color="#c4bada"/>
+<stop offset="0.875" stop-color="#f9f4fe"/>
+<stop offset="1.000" stop-color="#6d679d"/>
+</linearGradient>
+<linearGradient id="chrome" x2="0" y2="1">
+<stop offset="0.000" stop-color="#55487b"/>
+<stop offset="0.167" stop-color="#faf9ff"/>
+<stop offset="0.333" stop-color="#9690b1"/>
+<stop offset="0.500" stop-color="#6f6584"/>
+<stop offset="0.667" stop-color="#b0abc8"/>
+<stop offset="0.833" stop-color="#ffffff"/>
+<stop offset="1.000" stop-color="#4a3d6c"/>
+</linearGradient>
+<linearGradient id="edge" x2="1" y2="0">
+<stop offset="0.000" stop-color="#2a163d"/>
+<stop offset="0.250" stop-color="#8368d1"/>
+<stop offset="0.500" stop-color="#dbd1ed"/>
+<stop offset="0.750" stop-color="#55476d"/>
+<stop offset="1.000" stop-color="#1c133b"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="1440" height="3112" rx="0" fill="#fffdf5" stroke="none" stroke-width="0"/>
+<g id="01-Navigation">
+<rect x="0" y="0" width="1440" height="96" rx="0" fill="#fffdf5" stroke="none" stroke-width="0"/>
+<text x="79" y="63" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="47" letter-spacing="-4" text-anchor="start" fill="#ff54cf">copod</text>
+<text x="80" y="59" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="47" letter-spacing="-4" text-anchor="start" fill="#141217">copod</text>
+<path d="M242.0 23.0L244.1 30.9L252.0 33.0L244.1 35.1L242.0 43.0L239.9 35.1L232.0 33.0L239.9 30.9Z" fill="#141217" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="570" y="58" font-family="Arial, sans-serif" font-weight="700" font-size="20" letter-spacing="-0.5" text-anchor="start" fill="#141217">The studio</text>
+<text x="755" y="58" font-family="Arial, sans-serif" font-weight="700" font-size="20" letter-spacing="-0.5" text-anchor="start" fill="#141217">How it works</text>
+<text x="955" y="58" font-family="Arial, sans-serif" font-weight="700" font-size="20" letter-spacing="-0.5" text-anchor="start" fill="#141217">Pricing</text>
+<rect x="1147" y="20" width="213" height="55" rx="27.5" fill="#141217" stroke="#141217" stroke-width="3"/>
+<text x="1172" y="54.15" font-family="Arial, sans-serif" font-weight="700" font-size="19" letter-spacing="-0.48" text-anchor="start" fill="#fffdf5">Get in touch</text>
+<path d="M1317 54.5l14 -14 M1317 40.5h14v14" fill="none" stroke="#fffdf5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="02-Hero">
+<rect x="0" y="96" width="1440" height="706" rx="0" fill="#baff36" stroke="none" stroke-width="0"/>
+<path d="M0 96L1440 96" fill="none" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="Studio-Microphone">
+<ellipse cx="1060" cy="449" rx="284" ry="284" fill="#141217" stroke="none" stroke-width="0"/>
+<ellipse cx="1050" cy="439" rx="284" ry="284" fill="#5122eb" stroke="#141217" stroke-width="4"/>
+<ellipse cx="1050" cy="439" rx="254" ry="254" fill="none" stroke="#764fff" stroke-width="1.8"/>
+<ellipse cx="1050" cy="439" rx="231" ry="231" fill="none" stroke="#764fff" stroke-width="1.8"/>
+<ellipse cx="1050" cy="439" rx="208" ry="208" fill="none" stroke="#764fff" stroke-width="1.8"/>
+<ellipse cx="1050" cy="439" rx="185" ry="185" fill="none" stroke="#764fff" stroke-width="1.8"/>
+<g id="Orbit" transform="rotate(-23 1050 439)">
+<ellipse cx="1050" cy="439" rx="351" ry="106" fill="none" stroke="#141217" stroke-width="4"/>
+</g>
+<path d="M796.0 217.0L804.0 248.0L835.0 256.0L804.0 264.0L796.0 295.0L788.0 264.0L757.0 256.0L788.0 248.0Z" fill="#fffdf5" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M851.0 628.0L856.7 650.3L879.0 656.0L856.7 661.7L851.0 684.0L845.3 661.7L823.0 656.0L845.3 650.3Z" fill="#fffdf5" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1306.0 199.0L1310.9 218.1L1330.0 223.0L1310.9 227.9L1306.0 247.0L1301.1 227.9L1282.0 223.0L1301.1 218.1Z" fill="#fffdf5" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1257.0 540.0L1260.1 551.9L1272.0 555.0L1260.1 558.1L1257.0 570.0L1253.9 558.1L1242.0 555.0L1253.9 551.9Z" fill="#fffdf5" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1250.0 634.0L1258.4 666.6L1291.0 675.0L1258.4 683.4L1250.0 716.0L1241.6 683.4L1209.0 675.0L1241.6 666.6Z" fill="#ff54cf" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M755.0 371.0L757.5 380.5L767.0 383.0L757.5 385.5L755.0 395.0L752.5 385.5L743.0 383.0L752.5 380.5Z" fill="#fffdf5" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1385.0 436.0L1388.3 448.7L1401.0 452.0L1388.3 455.3L1385.0 468.0L1381.7 455.3L1369.0 452.0L1381.7 448.7Z" fill="#fffdf5" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1002" cy="705" rx="152" ry="21" fill="#141217" stroke="none" stroke-width="0"/>
+<g id="Base">
+<rect x="982" y="544" width="53" height="134" rx="12" fill="url(#silver)" stroke="#141217" stroke-width="5"/>
+<rect x="978" y="636" width="61" height="26" rx="5" fill="url(#chrome)" stroke="#141217" stroke-width="4"/>
+<path d="M890 697C889 664 932 648 1008 648C1080 648 1123 663 1125 697L1125 709Q1008 750 890 710Z" fill="url(#silver)" stroke="#141217" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1008" cy="692" rx="116" ry="30" fill="url(#edge)" stroke="#141217" stroke-width="5"/>
+<ellipse cx="1008" cy="682" rx="104" ry="25" fill="url(#chrome)" stroke="#141217" stroke-width="3"/>
+<path d="M979 633L977 655Q1009 668 1039 654L1037 633Z" fill="url(#silver)" stroke="#141217" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="Mic-and-yoke" transform="translate(1050 403) rotate(16)">
+<path d="M-172 -45V57Q-171 181 0 181Q172 181 172 57V-45" fill="none" stroke="#141217" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-172 -45V57Q-171 181 0 181Q172 181 172 57V-45" fill="none" stroke="url(#silver)" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-181 -43V45Q-181 177 -13 187" fill="none" stroke="#fffdf5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-151" y="-47" width="303" height="52" rx="6" fill="url(#chrome)" stroke="#141217" stroke-width="4"/>
+<rect x="-194" y="-55" width="46" height="66" rx="11" fill="url(#silver)" stroke="#141217" stroke-width="5"/>
+<ellipse cx="-171" cy="-22" rx="16" ry="23" fill="url(#chrome)" stroke="#141217" stroke-width="3"/>
+<path d="M-175 -32L-167 -12" fill="none" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="148" y="-55" width="46" height="66" rx="11" fill="url(#silver)" stroke="#141217" stroke-width="5"/>
+<ellipse cx="171" cy="-22" rx="16" ry="23" fill="url(#chrome)" stroke="#141217" stroke-width="3"/>
+<path d="M167 -32L175 -12" fill="none" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-120" y="-217" width="260" height="342" rx="108" fill="url(#edge)" stroke="#141217" stroke-width="6"/>
+<rect x="-143" y="-226" width="251" height="350" rx="103" fill="url(#silver)" stroke="#141217" stroke-width="5"/>
+<rect x="-126" y="-208" width="216" height="314" rx="96" fill="url(#chrome)" stroke="#141217" stroke-width="3"/>
+<rect x="-117" y="-197" width="197" height="292" rx="88" fill="#141217" stroke="none" stroke-width="0"/>
+<rect x="-79" y="-184" width="120" height="13" rx="6" fill="url(#silver)" stroke="#141217" stroke-width="2"/>
+<path d="M-71 -182L29 -182" fill="none" stroke="#fffdf5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-105" y="-156" width="172" height="13" rx="6" fill="url(#silver)" stroke="#141217" stroke-width="2"/>
+<path d="M-97 -154L55 -154" fill="none" stroke="#fffdf5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-116" y="-128" width="194" height="13" rx="6" fill="url(#silver)" stroke="#141217" stroke-width="2"/>
+<path d="M-108 -126L66 -126" fill="none" stroke="#fffdf5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-119" y="-100" width="200" height="13" rx="6" fill="url(#silver)" stroke="#141217" stroke-width="2"/>
+<path d="M-111 -98L69 -98" fill="none" stroke="#fffdf5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-119" y="-72" width="200" height="13" rx="6" fill="url(#silver)" stroke="#141217" stroke-width="2"/>
+<path d="M-111 -70L69 -70" fill="none" stroke="#fffdf5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-119" y="-44" width="200" height="13" rx="6" fill="url(#silver)" stroke="#141217" stroke-width="2"/>
+<path d="M-111 -42L69 -42" fill="none" stroke="#fffdf5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-119" y="-16" width="200" height="13" rx="6" fill="url(#silver)" stroke="#141217" stroke-width="2"/>
+<path d="M-111 -14L69 -14" fill="none" stroke="#fffdf5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-117" y="12" width="196" height="13" rx="6" fill="url(#silver)" stroke="#141217" stroke-width="2"/>
+<path d="M-109 14L67 14" fill="none" stroke="#fffdf5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-109" y="40" width="180" height="13" rx="6" fill="url(#silver)" stroke="#141217" stroke-width="2"/>
+<path d="M-101 42L59 42" fill="none" stroke="#fffdf5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-89" y="68" width="140" height="13" rx="6" fill="url(#silver)" stroke="#141217" stroke-width="2"/>
+<path d="M-81 70L39 70" fill="none" stroke="#fffdf5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-38" y="-213" width="38" height="324" rx="17" fill="url(#silver)" stroke="#141217" stroke-width="3"/>
+<ellipse cx="-19" cy="-44" rx="46" ry="46" fill="#141217" stroke="#141217" stroke-width="3"/>
+<ellipse cx="-19" cy="-44" rx="38" ry="38" fill="#baff36" stroke="#141217" stroke-width="2"/>
+<path d="M-40 -57L-40 -31" fill="none" stroke="#141217" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-33 -60L-33 -28" fill="none" stroke="#141217" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-26 -59L-26 -29" fill="none" stroke="#141217" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-19 -54L-19 -34" fill="none" stroke="#141217" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-12 -49L-12 -39" fill="none" stroke="#141217" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-5 -49L-5 -39" fill="none" stroke="#141217" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 -50L2 -38" fill="none" stroke="#141217" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-108 -189Q-53 -255 56 -207" fill="none" stroke="#fffdf5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M102 -138Q125 -65 100 27" fill="none" stroke="#b0a3eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="Live-sticker" transform="rotate(-10 857 560)">
+<rect x="750" y="527" width="177" height="66" rx="7" fill="#141217" stroke="none" stroke-width="0"/>
+<rect x="744" y="521" width="177" height="66" rx="7" fill="#ff54cf" stroke="#141217" stroke-width="4"/>
+<ellipse cx="775" cy="554" rx="10" ry="10" fill="#141217" stroke="none" stroke-width="0"/>
+<text x="799" y="565" font-family="Courier New, monospace" font-weight="700" font-size="29" letter-spacing="0" text-anchor="start" fill="#141217">ON AIR</text>
+</g>
+<g id="Sound-sticker" transform="rotate(10 1280 331)">
+<path d="M1194 283H1360Q1378 283 1378 301V370Q1378 388 1360 388H1253L1220 413V388H1194Q1176 388 1176 370V301Q1176 283 1194 283Z" fill="#141217" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1187 275H1353Q1371 275 1371 293V362Q1371 380 1353 380H1246L1213 405V380H1187Q1169 380 1169 362V293Q1169 275 1187 275Z" fill="#fffdf5" stroke="#141217" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1193 306L1193 346" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1204 301L1204 351" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1215 303L1215 349" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1226 309L1226 343" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1237 317L1237 335" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1248 317L1248 335" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1259 316L1259 336" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1270 320L1270 332" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1281 310L1281 342" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1292 298L1292 354" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1303 289L1303 363" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1314 284L1314 368" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1325 286L1325 366" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1336 294L1336 358" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1347 306L1347 346" fill="none" stroke="#141217" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<ellipse cx="89" cy="181" rx="6" ry="6" fill="#ff54cf" stroke="#141217" stroke-width="2"/>
+<text x="107" y="187" font-family="Courier New, monospace" font-weight="700" font-size="17" letter-spacing="1" text-anchor="start" fill="#141217">MANAGED PODCAST STUDIO   /   NEW DELHI</text>
+<text x="73" y="313" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="113" letter-spacing="-7.12" text-anchor="start" fill="#141217">Your first</text>
+<text x="73" y="429" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="127" letter-spacing="-8.0" text-anchor="start" fill="#5122eb">podcast</text>
+<text x="73" y="540" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="103" letter-spacing="-6.49" text-anchor="start" fill="#141217">starts here.</text>
+<text x="84" y="605" font-family="Arial, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="start" fill="#141217">Bring a guest and an idea. We’ll set up the mics,</text>
+<text x="84" y="642" font-family="Arial, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="start" fill="#141217">cameras and space for your first recording.</text>
+<rect x="84" y="687" width="295" height="67" rx="33.5" fill="#141217" stroke="#141217" stroke-width="3"/>
+<text x="109" y="728.2" font-family="Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="-0.55" text-anchor="start" fill="#fffdf5">Plan my recording</text>
+<path d="M336 727.5l14 -14 M336 713.5h14v14" fill="none" stroke="#fffdf5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="421" y="730" font-family="Arial, sans-serif" font-weight="700" font-size="21" letter-spacing="-0.53" text-anchor="start" fill="#141217">See the studio</text>
+<path d="M421 738L563 738" fill="none" stroke="#141217" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="03-Tape">
+<rect x="0" y="802" width="1440" height="86" rx="0" fill="#141217" stroke="none" stroke-width="0"/>
+<path d="M42.0 827.0L45.4 836.7L54.7 832.3L50.3 841.6L60.0 845.0L50.3 848.4L54.7 857.7L45.4 853.3L42.0 863.0L38.6 853.3L29.3 857.7L33.7 848.4L24.0 845.0L33.7 841.6L29.3 832.3L38.6 836.7Z" fill="#ff54cf" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="81" y="856" font-family="Courier New, monospace" font-weight="700" font-size="29" letter-spacing="0.5" text-anchor="start" fill="#fffdf5">STUDIO SPACE</text>
+<path d="M366.0 827.0L369.4 836.7L378.7 832.3L374.3 841.6L384.0 845.0L374.3 848.4L378.7 857.7L369.4 853.3L366.0 863.0L362.6 853.3L353.3 857.7L357.7 848.4L348.0 845.0L357.7 841.6L353.3 832.3L362.6 836.7Z" fill="#ff54cf" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="405" y="856" font-family="Courier New, monospace" font-weight="700" font-size="29" letter-spacing="0.5" text-anchor="start" fill="#fffdf5">LIVE SUPPORT</text>
+<path d="M703.0 827.0L706.4 836.7L715.7 832.3L711.3 841.6L721.0 845.0L711.3 848.4L715.7 857.7L706.4 853.3L703.0 863.0L699.6 853.3L690.3 857.7L694.7 848.4L685.0 845.0L694.7 841.6L690.3 832.3L699.6 836.7Z" fill="#ff54cf" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="742" y="856" font-family="Courier New, monospace" font-weight="700" font-size="29" letter-spacing="0.5" text-anchor="start" fill="#fffdf5">VIDEO SHOOT</text>
+<path d="M1026.0 827.0L1029.4 836.7L1038.7 832.3L1034.3 841.6L1044.0 845.0L1034.3 848.4L1038.7 857.7L1029.4 853.3L1026.0 863.0L1022.6 853.3L1013.3 857.7L1017.7 848.4L1008.0 845.0L1017.7 841.6L1013.3 832.3L1022.6 836.7Z" fill="#ff54cf" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1065" y="856" font-family="Courier New, monospace" font-weight="700" font-size="29" letter-spacing="0.5" text-anchor="start" fill="#fffdf5">POST-PRODUCTION</text>
+</g>
+<g id="04-Studio">
+<ellipse cx="88" cy="994" rx="6" ry="6" fill="#ff54cf" stroke="#141217" stroke-width="2"/>
+<text x="106" y="1000" font-family="Courier New, monospace" font-weight="700" font-size="17" letter-spacing="1" text-anchor="start" fill="#141217">WHY COPOD</text>
+<text x="75" y="1091" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="79" letter-spacing="-4.98" text-anchor="start" fill="#141217">Skip the gear hunt.</text>
+<text x="80" y="1150" font-family="Arial, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="start" fill="#141217">A managed studio for the parts of podcasting that happen before you press record.</text>
+<g id="Benefit-1" transform="translate(80 1224)">
+<rect x="6" y="8" width="407" height="336" rx="22" fill="#141217" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="407" height="336" rx="22" fill="#ff54cf" stroke="#141217" stroke-width="3"/>
+<rect x="40" y="65" width="107" height="70" rx="13" fill="#fffdf5" stroke="#141217" stroke-width="5"/>
+<path d="M145 84L184 66V133L145 115Z" fill="#141217" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="76" cy="99" rx="19" ry="19" fill="#5122eb" stroke="#141217" stroke-width="4"/>
+<ellipse cx="76" cy="99" rx="7" ry="7" fill="#fffdf5" stroke="none" stroke-width="0"/>
+<path d="M147.0 30.0L151.3 46.7L168.0 51.0L151.3 55.3L147.0 72.0L142.7 55.3L126.0 51.0L142.7 46.7Z" fill="#baff36" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="373" y="65" font-family="Courier New, monospace" font-weight="700" font-size="24" letter-spacing="1" text-anchor="end" fill="#141217">01</text>
+<text x="32" y="208" font-family="Arial, sans-serif" font-weight="700" font-size="34" letter-spacing="-0.85" text-anchor="start" fill="#141217">Walk in ready</text>
+<text x="32" y="255" font-family="Arial, sans-serif" font-weight="400" font-size="22" letter-spacing="0" text-anchor="start" fill="#141217">Leave the cameras, lighting and</text>
+<text x="32" y="286" font-family="Arial, sans-serif" font-weight="400" font-size="22" letter-spacing="0" text-anchor="start" fill="#141217">sound checks to the studio crew.</text>
+</g>
+<g id="Benefit-2" transform="translate(515 1224)">
+<rect x="6" y="8" width="407" height="336" rx="22" fill="#141217" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="407" height="336" rx="22" fill="#baff36" stroke="#141217" stroke-width="3"/>
+<path d="M45 57H156V97Q156 140 104 140Q45 140 45 97Z" fill="#fffdf5" stroke="#141217" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M157 65C202 55 201 111 159 109" fill="none" stroke="#141217" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="101" cy="60" rx="55" ry="12" fill="#ff54cf" stroke="#141217" stroke-width="4"/>
+<path d="M64 43Q54 32 65 23M92 43Q82 32 93 23" fill="none" stroke="#141217" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M78 99Q100 123 123 99" fill="none" stroke="#141217" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="373" y="65" font-family="Courier New, monospace" font-weight="700" font-size="24" letter-spacing="1" text-anchor="end" fill="#141217">02</text>
+<text x="32" y="208" font-family="Arial, sans-serif" font-weight="700" font-size="34" letter-spacing="-0.85" text-anchor="start" fill="#141217">Put guests at ease</text>
+<text x="32" y="255" font-family="Arial, sans-serif" font-weight="400" font-size="22" letter-spacing="0" text-anchor="start" fill="#141217">Welcome your guests, settle in</text>
+<text x="32" y="286" font-family="Arial, sans-serif" font-weight="400" font-size="22" letter-spacing="0" text-anchor="start" fill="#141217">and focus on the conversation.</text>
+</g>
+<g id="Benefit-3" transform="translate(950 1224)">
+<rect x="6" y="8" width="407" height="336" rx="22" fill="#141217" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="407" height="336" rx="22" fill="#5122eb" stroke="#141217" stroke-width="3"/>
+<rect x="45" y="55" width="129" height="83" rx="9" fill="#141217" stroke="#141217" stroke-width="5"/>
+<rect x="38" y="47" width="129" height="83" rx="9" fill="#fffdf5" stroke="#141217" stroke-width="4"/>
+<rect x="48" y="54" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<rect x="48" y="116" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<rect x="64" y="54" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<rect x="64" y="116" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<rect x="80" y="54" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<rect x="80" y="116" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<rect x="96" y="54" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<rect x="96" y="116" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<rect x="112" y="54" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<rect x="112" y="116" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<rect x="128" y="54" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<rect x="128" y="116" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<rect x="144" y="54" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<rect x="144" y="116" width="9" height="6" rx="0" fill="#5122eb" stroke="none" stroke-width="0"/>
+<path d="M91 71V105L120 88Z" fill="#ff54cf" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.0 27.0L171.9 46.1L191.0 51.0L171.9 55.9L167.0 75.0L162.1 55.9L143.0 51.0L162.1 46.1Z" fill="#baff36" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="373" y="65" font-family="Courier New, monospace" font-weight="700" font-size="24" letter-spacing="1" text-anchor="end" fill="#fffdf5">03</text>
+<text x="32" y="208" font-family="Arial, sans-serif" font-weight="700" font-size="34" letter-spacing="-0.85" text-anchor="start" fill="#fffdf5">Build on each show</text>
+<text x="32" y="255" font-family="Arial, sans-serif" font-weight="400" font-size="22" letter-spacing="0" text-anchor="start" fill="#fffdf5">Ask about editing, branding and</text>
+<text x="32" y="286" font-family="Arial, sans-serif" font-weight="400" font-size="22" letter-spacing="0" text-anchor="start" fill="#fffdf5">short clips for your next release.</text>
+</g>
+</g>
+<g id="05-How-it-works" transform="translate(0 1675)">
+<rect x="0" y="0" width="1440" height="402" rx="0" fill="#141217" stroke="none" stroke-width="0"/>
+<ellipse cx="87" cy="79" rx="6" ry="6" fill="#ff54cf" stroke="#141217" stroke-width="2"/>
+<text x="105" y="85" font-family="Courier New, monospace" font-weight="700" font-size="17" letter-spacing="1" text-anchor="start" fill="#fffdf5">HOW IT WORKS</text>
+<text x="73" y="185" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="69" letter-spacing="-4.35" text-anchor="start" fill="#fffdf5">You do the</text>
+<text x="73" y="265" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="76" letter-spacing="-4.79" text-anchor="start" fill="#baff36">talking.</text>
+<ellipse cx="685" cy="88" rx="25" ry="25" fill="#baff36" stroke="none" stroke-width="0"/>
+<text x="685" y="96" font-family="Courier New, monospace" font-weight="700" font-size="22" letter-spacing="0" text-anchor="middle" fill="#141217">1</text>
+<text x="745" y="83" font-family="Arial, sans-serif" font-weight="700" font-size="28" letter-spacing="-0.7" text-anchor="start" fill="#fffdf5">Plan the session</text>
+<text x="745" y="120" font-family="Arial, sans-serif" font-weight="400" font-size="21" letter-spacing="0" text-anchor="start" fill="#fffdf5">Choose an episode count and tell us your dates.</text>
+<path d="M659 152L1359 152" fill="none" stroke="#544f58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="685" cy="198" rx="25" ry="25" fill="#ff54cf" stroke="none" stroke-width="0"/>
+<text x="685" y="206" font-family="Courier New, monospace" font-weight="700" font-size="22" letter-spacing="0" text-anchor="middle" fill="#141217">2</text>
+<text x="745" y="193" font-family="Arial, sans-serif" font-weight="700" font-size="28" letter-spacing="-0.7" text-anchor="start" fill="#fffdf5">Invite your guests</text>
+<text x="745" y="230" font-family="Arial, sans-serif" font-weight="400" font-size="21" letter-spacing="0" text-anchor="start" fill="#fffdf5">Bring the voices you want your audience to hear.</text>
+<path d="M659 262L1359 262" fill="none" stroke="#544f58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="685" cy="308" rx="25" ry="25" fill="#baff36" stroke="none" stroke-width="0"/>
+<text x="685" y="316" font-family="Courier New, monospace" font-weight="700" font-size="22" letter-spacing="0" text-anchor="middle" fill="#141217">3</text>
+<text x="745" y="303" font-family="Arial, sans-serif" font-weight="700" font-size="28" letter-spacing="-0.7" text-anchor="start" fill="#fffdf5">Press record</text>
+<text x="745" y="340" font-family="Arial, sans-serif" font-weight="400" font-size="21" letter-spacing="0" text-anchor="start" fill="#fffdf5">The crew handles the setup while you host.</text>
+</g>
+<g id="06-Price-estimate">
+<rect x="0" y="2077" width="1440" height="602" rx="0" fill="#fffdf5" stroke="none" stroke-width="0"/>
+<path d="M0 2077L0 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 2077L50 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 2077L100 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 2077L150 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200 2077L200 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 2077L250 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300 2077L300 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350 2077L350 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 2077L400 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 2077L450 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500 2077L500 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M550 2077L550 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600 2077L600 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M650 2077L650 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M700 2077L700 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M750 2077L750 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800 2077L800 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M850 2077L850 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M900 2077L900 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M950 2077L950 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1000 2077L1000 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1050 2077L1050 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1100 2077L1100 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1150 2077L1150 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1200 2077L1200 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1250 2077L1250 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1300 2077L1300 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1350 2077L1350 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1400 2077L1400 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1450 2077L1450 2679" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 2077L1440 2077" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 2127L1440 2127" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 2177L1440 2177" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 2227L1440 2227" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 2277L1440 2277" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 2327L1440 2327" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 2377L1440 2377" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 2427L1440 2427" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 2477L1440 2477" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 2527L1440 2527" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 2577L1440 2577" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 2627L1440 2627" fill="none" stroke="#dedcd3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="87" cy="2198" rx="6" ry="6" fill="#ff54cf" stroke="#141217" stroke-width="2"/>
+<text x="105" y="2204" font-family="Courier New, monospace" font-weight="700" font-size="17" letter-spacing="1" text-anchor="start" fill="#141217">RECORDING ESTIMATE</text>
+<text x="76" y="2311" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="71" letter-spacing="-4.47" text-anchor="start" fill="#141217">Plan your</text>
+<text x="76" y="2390" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="76" letter-spacing="-4.79" text-anchor="start" fill="#5122eb">first run.</text>
+<text x="82" y="2460" font-family="Arial, sans-serif" font-weight="700" font-size="24" letter-spacing="-0.6" text-anchor="start" fill="#141217">Recording is priced per episode.</text>
+<text x="82" y="2500" font-family="Arial, sans-serif" font-weight="400" font-size="23" letter-spacing="0" text-anchor="start" fill="#141217">Ask for a quote for guests, crew,</text>
+<text x="82" y="2533" font-family="Arial, sans-serif" font-weight="400" font-size="23" letter-spacing="0" text-anchor="start" fill="#141217">refreshments and other extras.</text>
+<rect x="683" y="2173" width="675" height="438" rx="25" fill="#141217" stroke="none" stroke-width="0"/>
+<rect x="674" y="2163" width="675" height="438" rx="25" fill="#fffdf5" stroke="#141217" stroke-width="4"/>
+<text x="718" y="2227" font-family="Arial, sans-serif" font-weight="700" font-size="26" letter-spacing="-0.65" text-anchor="start" fill="#141217">Episodes</text>
+<rect x="1090" y="2188" width="214" height="59" rx="29" fill="#baff36" stroke="#141217" stroke-width="3"/>
+<text x="1121" y="2229" font-family="Arial, sans-serif" font-weight="700" font-size="27" letter-spacing="-0.68" text-anchor="start" fill="#141217">−</text>
+<text id="episode-count" x="1197" y="2229" font-family="Arial, sans-serif" font-weight="700" font-size="28" letter-spacing="0" text-anchor="middle" fill="#141217">4</text>
+<text x="1259" y="2229" font-family="Arial, sans-serif" font-weight="700" font-size="27" letter-spacing="-0.68" text-anchor="start" fill="#141217">+</text>
+<path d="M719 2274L1304 2274" fill="none" stroke="#141217" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="718" y="2321" font-family="Arial, sans-serif" font-weight="400" font-size="22" letter-spacing="0" text-anchor="start" fill="#64606b">INR 10,000 per episode</text>
+<text x="1304" y="2321" font-family="Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="0" text-anchor="end" fill="#5122eb">Add services</text>
+<path d="M1171 2328L1304 2328" fill="none" stroke="#5122eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="quote" x="718" y="2424" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="74" letter-spacing="-4" text-anchor="start" fill="#141217">INR 40,000</text>
+<rect x="718" y="2461" width="585" height="60" rx="30.0" fill="#ff54cf" stroke="#141217" stroke-width="3"/>
+<text x="743" y="2498.7" font-family="Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="-0.55" text-anchor="start" fill="#141217">Ask about dates</text>
+<path d="M1260 2498.0l14 -14 M1260 2484.0h14v14" fill="none" stroke="#141217" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="718" y="2560" font-family="Arial, sans-serif" font-weight="400" font-size="20" letter-spacing="0" text-anchor="start" fill="#64606b">Flyer estimate only. Confirm current rates with Copod.</text>
+</g>
+<g id="07-Contact">
+<rect x="0" y="2679" width="1440" height="302" rx="0" fill="#baff36" stroke="none" stroke-width="0"/>
+<path d="M0 2679L1440 2679" fill="none" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="89" cy="2762" rx="6" ry="6" fill="#ff54cf" stroke="#141217" stroke-width="2"/>
+<text x="107" y="2768" font-family="Courier New, monospace" font-weight="700" font-size="17" letter-spacing="1" text-anchor="start" fill="#141217">WEST END MARG   /   NEW DELHI</text>
+<text x="73" y="2886" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="82" letter-spacing="-5.17" text-anchor="start" fill="#141217">Let’s talk.</text>
+<path d="M593.0 2777.0L603.8 2798.3L625.8 2788.9L620.4 2812.2L643.2 2819.1L624.1 2833.5L637.2 2853.5L613.3 2852.2L610.4 2875.9L593.0 2859.6L575.6 2875.9L572.7 2852.2L548.8 2853.5L561.9 2833.5L542.8 2819.1L565.6 2812.2L560.2 2788.9L582.2 2798.3Z" fill="#ff54cf" stroke="#141217" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="824" y="2797" font-family="Arial, sans-serif" font-weight="700" font-size="38" letter-spacing="-0.95" text-anchor="start" fill="#141217">contact@umun.in</text>
+<path d="M1327 2791l20 -20 M1327 2771h20v20" fill="none" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M824 2824L1356 2824" fill="none" stroke="#141217" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="824" y="2899" font-family="Arial, sans-serif" font-weight="700" font-size="38" letter-spacing="-0.95" text-anchor="start" fill="#141217">+91 888 202 1243</text>
+<path d="M1327 2893l20 -20 M1327 2873h20v20" fill="none" stroke="#141217" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="08-Footer">
+<rect x="0" y="2981" width="1440" height="131" rx="0" fill="#141217" stroke="none" stroke-width="0"/>
+<text x="79" y="3062" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="47" letter-spacing="-4" text-anchor="start" fill="#ff54cf">copod</text>
+<text x="80" y="3058" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="47" letter-spacing="-4" text-anchor="start" fill="#fffdf5">copod</text>
+<path d="M242.0 3022.0L244.1 3029.9L252.0 3032.0L244.1 3034.1L242.0 3042.0L239.9 3034.1L232.0 3032.0L239.9 3029.9Z" fill="#fffdf5" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596" y="3058" font-family="Arial, sans-serif" font-weight="700" font-size="23" letter-spacing="-0.58" text-anchor="start" fill="#fffdf5">@copodstudio</text>
+<text x="861" y="3058" font-family="Arial, sans-serif" font-weight="700" font-size="23" letter-spacing="-0.58" text-anchor="start" fill="#fffdf5">copod.space</text>
+<text x="1198" y="3058" font-family="Arial, sans-serif" font-weight="700" font-size="21" letter-spacing="-0.53" text-anchor="start" fill="#baff36">Back to top</text>
+<path d="M1334 3062V3040M1325 3049L1334 3040L1343 3049" fill="none" stroke="#baff36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

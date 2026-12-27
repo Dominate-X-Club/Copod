@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Copod • Studio desktop prototype</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #141217; color: #141217; font: 18px Arial, sans-serif }
+    main { margin: auto; width: min(100%, 1440px); min-width: 900px; position: relative; container-type: inline-size }
+    img { display: block; width: 100%; height: auto }
+    .spot {
+      position: absolute;
+      left: calc(var(--x, 0) * 100cqw / 1440);
+      top: calc(var(--y, 0) * 100cqw / 1440);
+      width: calc(var(--w, 1) * 100cqw / 1440);
+      height: calc(var(--h, 1) * 100cqw / 1440);
+    }
+    button, a { border: none; border-radius: 50px; padding: 0; cursor: pointer; background: transparent }
+    :focus-visible { outline: 4px solid #5122eb; outline-offset: 3px; box-shadow: 0 0 0 9px white }
+    a.spot:hover, button.spot:hover { box-shadow: inset 0 0 0 2px #5122eb; background: #5122eb14 }
+    .spot:disabled { cursor: default; background: #baff3680 }
+    #count { background: #baff36; font: bold 1.945cqw/3.25cqw Arial, sans-serif; text-align: center }
+    #total { background: #fffdf5; font: 900 5.139cqw/6.8cqw "Arial Black", Arial, sans-serif; letter-spacing: -.278cqw }
+    #services { color: #5122eb; background: #fffdf5; text-decoration: underline; font: bold 1.53cqw Arial, sans-serif }
+    dialog { background: #fffdf5; color: inherit; padding: 24px; width: min(480px, 94vw); border: 3px solid; border-radius: 20px; box-shadow: 6px 6px #141217 }
+    dialog::backdrop { background: #141217aa }
+    h2 { margin: 0; letter-spacing: -1px }
+    p { font-size: 16px; line-height: 1.45 }
+    label { display: flex; justify-content: space-between; gap: 12px; align-items: center; margin: .7em 0; font-weight: bold }
+    select, dialog button { font: inherit; padding: 9px; border: 2px solid #141217; border-radius: 10px; background: white; color: inherit }
+    select { width: 53%; font-size: 16px }
+    dialog button { background: #baff36; width: 100%; font-weight: bold; margin-top: 12px }
+    dialog button:hover { background: #ff54cf }
+    #subtotal { display: block; font-size: 24px; font-weight: bold }
+  </style>
+</head>
+<body>
+  <main id="top" aria-label="Copod studio">
+    <img src="copod.svg" width="1440" height="3112" alt="Copod, a managed podcast studio in New Delhi. Bring a guest and an idea. The studio handles cameras, lighting and sound. Choose your episodes, invite guests and record. Confirm current rates with Copod.">
+    <nav aria-label="Sections">
+      <a class="spot" style="--x:550;--y:20;--w:143;--h:58" href="#studio" aria-label="The studio"></a>
+      <a class="spot" style="--x:734;--y:20;--w:165;--h:58" href="#steps" aria-label="How it works"></a>
+      <a class="spot" style="--x:934;--y:20;--w:114;--h:58" href="#pricing" aria-label="Pricing"></a>
+      <a class="spot" style="--x:1147;--y:20;--w:213;--h:55" href="#contact" aria-label="Get in touch"></a>
+    </nav>
+    <a class="spot" style="--x:84;--y:687;--w:295;--h:67" href="#pricing" aria-label="Plan my recording"></a>
+    <a class="spot" style="--x:403;--y:691;--w:184;--h:60" href="#studio" aria-label="See the studio"></a>
+    <span class="spot" id="studio" style="--y:888" tabindex="-1"></span>
+    <span class="spot" id="steps" style="--y:1675" tabindex="-1"></span>
+    <section aria-label="Recording estimate at INR 10,000 per episode">
+      <span class="spot" id="pricing" style="--y:2077" tabindex="-1"></span>
+      <button class="spot" id="less" style="--x:1090;--y:2188;--w:70;--h:59" aria-label="Remove one episode"></button>
+      <output class="spot" id="count" style="--x:1160;--y:2194;--w:74;--h:47" aria-label="Episodes">4</output>
+      <button class="spot" id="more" style="--x:1234;--y:2188;--w:70;--h:59" aria-label="Add one episode"></button>
+      <button class="spot" id="services" style="--x:1111;--y:2285;--w:211;--h:57" aria-haspopup="dialog">Add services</button>
+      <output class="spot" id="total" style="--x:715;--y:2348;--w:605;--h:99" aria-label="Estimated total">INR 40,000</output>
+      <a class="spot" style="--x:718;--y:2461;--w:585;--h:60" href="#contact" aria-label="Ask about dates"></a>
+    </section>
+    <span class="spot" id="contact" style="--y:2679" tabindex="-1"></span>
+    <a class="spot" style="--x:814;--y:2731;--w:550;--h:89" href="mailto:contact@umun.in" aria-label="Email contact@umun.in"></a>
+    <a class="spot" style="--x:814;--y:2836;--w:550;--h:89" href="tel:+918882021243" aria-label="Call +91 888 202 1243"></a>
+    <a class="spot" style="--x:843;--y:3013;--w:170;--h:66" href="https://www.copod.space/" aria-label="copod.space"></a>
+    <a class="spot" style="--x:1175;--y:3013;--w:190;--h:66" href="#top" aria-label="Back to top"></a>
+  </main>
+  <dialog aria-labelledby="service-title">
+    <form method="dialog">
+      <h2 id="service-title">Choose your extras</h2>
+      <p>Flyer rates in INR. Branding and web are one-time estimates. Video prices are per edit or short.</p>
+      <label>Branding <select id="brand"></select></label>
+      <label>Web presence <select id="web"></select></label>
+      <label>Long-form tier <select id="long"></select></label>
+      <label>Long edits <select id="edits"></select></label>
+      <label>Shorts tier <select id="short"></select></label>
+      <label>Shorts <select id="clips"></select></label>
+      <p id="breakdown"></p>
+      <output id="subtotal" aria-label="Estimated total with extras"></output>
+      <button>Done</button>
+    </form>
+  </dialog>
+  <script>
+    const byId = id => document.getElementById(id);
+    const dialog = document.querySelector('dialog');
+    const money = value => 'INR ' + value.toLocaleString('en-IN');
+    const rates = {
+      brand: [25000, 50000, 100000],
+      web: [15000, 40000, 80000],
+      long: [20000, 60000, 100000],
+      short: [3000, 6000, 12000]
+    };
+    for (const [id, prices] of Object.entries(rates)) {
+      byId(id).add(new Option('None', '0'));
+      prices.forEach((price, index) => {
+        const tier = ['Pro', 'Max', 'Ultra'][index];
+        byId(id).add(new Option(tier + ' · ' + money(price), price));
+      });
+    }
+    for (const id of ['edits', 'clips']) {
+      for (let n = 1; n <= 12; ++n) byId(id).add(new Option(n, n));
+    }
+    let episodes = 4;
+    const value = id => Number(byId(id).value);
+    function update() {
+      byId('less').disabled = episodes <= 1;
+      byId('more').disabled = episodes >= 12;
+      byId('count').value = episodes;
+      byId('edits').disabled = !value('long');
+      byId('clips').disabled = !value('short');
+      const recording = episodes * 10000;
+      const extras = value('brand') + value('web') +
+        value('long') * value('edits') + value('short') * value('clips');
+      byId('services').textContent = extras ? 'Edit services' : 'Add services';
+      byId('breakdown').textContent = money(recording) + ' recording + ' + money(extras) + ' extras';
+      byId('subtotal').value = byId('total').value = money(recording + extras);
+    }
+    byId('less').onclick = () => { episodes = Math.max(1, episodes - 1); update(); };
+    byId('more').onclick = () => { episodes = Math.min(12, episodes + 1); update(); };
+    byId('services').onclick = () => dialog.showModal();
+    dialog.addEventListener('change', update);
+    update();
+  </script>
+</body>
+</html>
