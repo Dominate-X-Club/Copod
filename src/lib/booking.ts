@@ -94,3 +94,25 @@ export function estimate(catalog: Catalog, selection: Selection, now: number) {
     total: price - discount,
   };
 }
+
+// Guest fees and upgrades are fixed across slots. Pick the least expensive
+// future slot per studio, then break price ties by date and start time.
+export function startingRates(catalog: Catalog, studioId: string, now: number) {
+  const studio = catalog.studios.find(item => item.id === studioId);
+  const slot = studio?.slots.filter(item => upcoming(item, now)).sort((a, b) =>
+    a.price - b.price || a.date.localeCompare(b.date) || a.time.localeCompare(b.time)
+  )[0];
+  if (!slot) return;
+
+  const { date, time } = slot;
+  const rows = categories.map(category => ({
+    category,
+    rates: guests.map(count => {
+      const selection = { studio: studioId, date, time, category, guests: count, code: "" };
+      const quote = estimate(catalog, selection, now);
+      if (!quote) return;
+      return { total: quote.total, href: bookingPath(JSON.stringify(selection)) };
+    }),
+  }));
+  return { date, time, rows };
+}

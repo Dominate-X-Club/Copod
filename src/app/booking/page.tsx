@@ -16,7 +16,10 @@ export default async function BookingPage({ searchParams }: { searchParams: { bo
   return (
     <main className="min-h-screen bg-black px-4 py-8 text-white sm:px-8 sm:py-12">
       <div className="mx-auto max-w-5xl">
-        <Link href="/" className="underline underline-offset-4">Back to Copod</Link>
+        <nav className="flex flex-wrap justify-between gap-4 underline-offset-4">
+          <Link href="/" className="underline">Back to Copod</Link>
+          <Link href="/facilities" className="underline">Facilities and pricing</Link>
+        </nav>
         <h1 className="mt-6 text-4xl font-bold tracking-tight sm:text-6xl">Plan your recording</h1>
         {!schedule ? (
           <p role="alert" className="mt-6">

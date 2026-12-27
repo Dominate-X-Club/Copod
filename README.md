@@ -84,3 +84,18 @@ validate availability, eligibility and price on the server.
 
 Run `node --experimental-strip-types --test tests/booking.test.mjs` with
 Node.js 22.6 or later to check scheduling, quoting and login handoff.
+
+### Facilities and pricing
+
+The public `/facilities` page links from `/booking`. The equipment overview
+describes the [West End Marg studio in the original brief](https://github.com/Dominate-X-Club/Copod/issues/1).
+It makes no assumptions about equipment at other studios or category benefits.
+
+The price comparison uses the planner’s `BOOKING_CATALOG_URL` and preview
+mode. Each studio uses its lowest-priced future slot, with the earliest start
+breaking ties. The table compares all nine guest and category combinations
+before discounts. Following a price sends the selection to the planner for a
+fresh estimate. No rates are stored in the URL.
+
+Run `node --experimental-strip-types --test tests/*.test.mjs` to include the
+comparison and booking handoff tests.
