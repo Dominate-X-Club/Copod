@@ -14,9 +14,9 @@ import { useToast } from "@/components/ui/use-toast"
 import { FaGoogle,FaSpotify } from "react-icons/fa";
 import Spinner from "@/components/Spinner";
 
-interface FormProps {}
+interface FormProps { booking?: string }
 
-const LoginForm: FC<FormProps> = ({}) => {
+const LoginForm: FC<FormProps> = ({ booking }) => {
   const [isLoading, setIsLoading] = useState(false);
   const { toast } = useToast()
   
@@ -30,7 +30,7 @@ const LoginForm: FC<FormProps> = ({}) => {
 
   const onSubmit = async(data: authFormInputs) => {
     setIsLoading(true);
-    const res=await login(data.email,data.password)
+    const res=await login(data.email, data.password, booking)
     if(res)
       {
         toast({

@@ -1,6 +1,7 @@
 "use client"
 import { Label } from "@radix-ui/react-label";
 import { Button } from "../ui/button";
+import Link from "next/link";
 
 export default function HeroFirst() {
     return <>
@@ -11,7 +12,7 @@ export default function HeroFirst() {
             <Label className="text-white text-xl pt-[40px]">with copod&apos;s Ready to Shoot, Hospitality Centric</Label>
             <Label className="text-white text-xl ">Managed Podcast Studio.</Label>
             <div className="pt-[40px]">
-                <Button>Start Podcasting, Instantly!</Button>
+                <Button asChild><Link href="/booking">Start Podcasting, Instantly!</Link></Button>
             </div>
         </div>
     </>
